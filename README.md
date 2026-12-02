@@ -22,8 +22,8 @@ Site pessoal de portfólio, desenvolvido com **Python** e **Django**, para apres
 1. **Clone o repositório**
 
    ```bash
-   git clone https://github.com/<seu-usuario>/site-portifolio.git
-   cd site-portifolio
+   git clone https://github.com/mayacabral/portifolio.git
+   cd portifolio
    ```
 
 2. **Crie e ative um ambiente virtual**
@@ -72,7 +72,7 @@ Site pessoal de portfólio, desenvolvido com **Python** e **Django**, para apres
 ## 📁 Estrutura do projeto
 
 ```
-site-portifolio/
+portifolio/
 ├── manage.py          # Utilitário de linha de comando do Django
 └── project/           # Configurações do projeto
     ├── __init__.py
@@ -99,6 +99,6 @@ Seções e funcionalidades planejadas para o site:
 
 <!-- Preencha com seus dados antes de publicar -->
 
-- GitHub: [@<seu-usuario>](https://github.com/<seu-usuario>)
+- GitHub: [@mayacabral](https://github.com/mayacabral)
 - LinkedIn: <seu-linkedin>
 - E-mail: <seu-email>
