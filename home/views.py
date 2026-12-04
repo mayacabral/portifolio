@@ -4,11 +4,11 @@ from django.shortcuts import render
 def home(request):
     return render(
         request,
-        'home/home.html'
+        'home/index.html'
     )
 
 
-def home(request):
+def quemsou(request):
     return render(
         request,
         'home/quemsou.html'

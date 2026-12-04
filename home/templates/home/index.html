@@ -1,0 +1,78 @@
+{% extends "global/base.html" %}
+{% load static %}
+
+{% block texto %}
+{# Este bloco fica dentro de um <h1> no base.html. #}
+{# As classes da div abaixo voltam o texto ao tamanho e peso normais. #}
+<div class="fs-6 fw-normal lh-base" >
+
+  {# Topo #}
+  <nav class="navbar border-bottom">
+    <div class="container">
+      <span class="navbar-brand fw-bold">Mayara Cabral</span>
+      
+    </div>
+  </nav>
+
+  <header style=
+    "background: url('{% static 'home/img/banner-mayara.jpg' %}') 
+    center / cover no-repeat; aspect-ratio: 1920 / 600;">
+    <h1 class="text-muted">Todo mês chega um livro surpresa com um mimo junto.</h1>
+    <span class="visually-hidden">Mayara Cabral, desenvolvedora de software</span>
+  </header>
+
+  {# Como funciona #}
+  <section class="container py-5 text-center">
+    <h2 class="mb-4">Formação profissional</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <h3 class="h5">1. Técnica em desenvolvimento web</h3>
+        <p class="text-muted">Clássicos ou lançamentos: você decide o que quer ler.</p>
+      </div>
+      <div class="col-md-4">
+        <h3 class="h5">2. Técnica em inteligência artificial</h3>
+        <p class="text-muted">Todo mês chega um livro surpresa com um mimo junto.</p>
+      </div>
+      <div class="col-md-4">
+        <h3 class="h5">3. Leia e converse</h3>
+        <p class="text-muted">Troque impressões com outras pessoas que leram o mesmo livro.</p>
+      </div>
+    </div>
+  </section>
+
+  {# Planos #}
+  <section id="planos" class="bg-light py-5">
+    <div class="container text-center">
+      <h2 class="mb-4">Escolha seu plano</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-5">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Clube Clássicos</h3>
+              <p class="text-muted">Obras consagradas, escolhidas a dedo.</p>
+              <p class="fs-4 fw-bold">R$ 59,90/mês</p>
+              <a href="#" class="btn btn-dark">Assinar</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-5">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Clube Novidades</h3>
+              <p class="text-muted">Lançamentos que todo mundo vai comentar.</p>
+              <p class="fs-4 fw-bold">R$ 59,90/mês</p>
+              <a href="#" class="btn btn-dark">Assinar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {# Rodapé #}
+  <footer class="py-4 text-center text-muted small border-top">
+    © 2026 Clube Marca-Página · projeto de portfólio
+  </footer>
+
+</div>
+{% endblock texto %}
